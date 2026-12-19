@@ -1,0 +1,405 @@
+/* ==================================
+   1. GLOBAL SETTINGS
+================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #081426;
+  color: #ffffff;
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+
+/* ==================================
+   2. MAIN CONTAINER
+================================== */
+
+.sunny-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+
+/* ==================================
+   3. HEADER
+================================== */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px 0;
+  border-bottom: 1px solid #263c56;
+}
+
+.brand h1 {
+  font-size: 23px;
+  letter-spacing: 1px;
+  color: #55e6cf;
+}
+
+.brand p {
+  font-size: 12px;
+  color: #a9bed3;
+}
+
+.status {
+  font-size: 12px;
+  color: #55e6cf;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #55e6cf;
+}
+
+
+/* ==================================
+   4. ASSISTANT SECTION
+================================== */
+
+.assistant-section {
+  text-align: center;
+  padding: 45px 10px;
+}
+
+.sunny-orb {
+  width: 115px;
+  height: 115px;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 55px;
+  color: #081426;
+  background: linear-gradient(135deg, #55e6cf, #54a8ff);
+  box-shadow: 0 0 35px rgba(85, 230, 207, 0.2);
+}
+
+.assistant-section h2 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.welcome-text {
+  color: #a9bed3;
+}
+
+.activation-text {
+  font-size: 12px;
+  color: #7891aa;
+  margin: 15px 0 22px;
+}
+
+
+/* ==================================
+   5. COMMAND INPUT
+================================== */
+
+.chat-box {
+  display: flex;
+  gap: 10px;
+  max-width: 650px;
+  margin: auto;
+}
+
+.chat-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #34506c;
+  border-radius: 10px;
+  background: #12243b;
+  color: white;
+  outline: none;
+}
+
+.chat-box input:focus {
+  border-color: #55e6cf;
+}
+
+.chat-box button {
+  padding: 0 22px;
+  border: none;
+  border-radius: 10px;
+  background: #55e6cf;
+  color: #081426;
+  font-weight: bold;
+}
+
+.chat-box button:active,
+.finance-inputs button:active {
+  transform: scale(0.98);
+}
+
+
+/* ==================================
+   6. RESPONSE BOX
+================================== */
+
+.response-box {
+  max-width: 650px;
+  min-height: 75px;
+  margin: 18px auto 0;
+  padding: 16px;
+  border-radius: 10px;
+  background: #12243b;
+  border: 1px solid #263c56;
+  color: #d8e8f5;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+
+/* ==================================
+   7. FINANCE PANEL
+================================== */
+
+.finance-panel {
+  margin: 25px 0;
+  padding: 22px;
+  border-radius: 16px;
+  background: #12243b;
+  border: 1px solid #263c56;
+}
+
+.finance-panel > h2 {
+  color: #55e6cf;
+  font-size: 23px;
+}
+
+.section-description {
+  color: #a9bed3;
+  font-size: 13px;
+  margin: 5px 0 20px;
+}
+
+
+/* ==================================
+   8. FINANCE SUMMARY
+================================== */
+
+.finance-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.finance-summary > div {
+  background: #1c3450;
+  padding: 16px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.finance-summary p {
+  color: #a9bed3;
+  font-size: 12px;
+}
+
+.finance-summary h3 {
+  color: #55e6cf;
+  font-size: 20px;
+  margin-top: 8px;
+}
+
+
+/* ==================================
+   9. FINANCE INPUTS
+================================== */
+
+.finance-inputs {
+  display: grid;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.finance-inputs h3 {
+  margin-bottom: 3px;
+}
+
+.finance-inputs input,
+.finance-inputs select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 9px;
+  border: 1px solid #34506c;
+  background: #081426;
+  color: white;
+  outline: none;
+}
+
+.finance-inputs input:focus,
+.finance-inputs select:focus {
+  border-color: #55e6cf;
+}
+
+.finance-inputs button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #55e6cf;
+  color: #081426;
+  font-weight: bold;
+}
+
+.finance-inputs button:last-child {
+  background: #b84c61;
+  color: white;
+}
+
+
+/* ==================================
+   10. TRANSACTION HISTORY
+================================== */
+
+.transaction-section h3 {
+  margin-bottom: 12px;
+}
+
+#transactionHistory {
+  color: #a9bed3;
+  font-size: 13px;
+}
+
+.transaction-item {
+  padding: 13px;
+  margin: 9px 0;
+  background: #1c3450;
+  border-radius: 9px;
+  border-left: 3px solid #55e6cf;
+  overflow-wrap: anywhere;
+}
+
+
+/* ==================================
+   11. FUTURE AGENTS
+================================== */
+
+.future-agents {
+  margin: 35px 0;
+}
+
+.future-agents h2 {
+  margin-bottom: 18px;
+  color: #55e6cf;
+}
+
+.agent-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.agent-card {
+  padding: 18px;
+  background: #12243b;
+  border: 1px solid #263c56;
+  border-radius: 12px;
+}
+
+.agent-card h3 {
+  font-size: 16px;
+}
+
+.agent-card p {
+  font-size: 12px;
+  color: #a9bed3;
+  margin: 8px 0;
+}
+
+.agent-card span {
+  color: #55e6cf;
+  font-size: 11px;
+}
+
+
+/* ==================================
+   12. FOOTER
+================================== */
+
+.sunny-footer {
+  text-align: center;
+  padding: 30px 10px;
+  border-top: 1px solid #263c56;
+  color: #7891aa;
+  font-size: 12px;
+}
+
+.sunny-footer h3 {
+  color: #55e6cf;
+  margin-bottom: 8px;
+}
+
+
+/* ==================================
+   13. MOBILE RESPONSIVENESS
+================================== */
+
+@media (max-width: 600px) {
+
+  .sunny-container {
+    padding: 14px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .finance-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-box {
+    flex-direction: column;
+  }
+
+  .chat-box input,
+  .chat-box button {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .assistant-section {
+    padding: 35px 5px;
+  }
+
+  .finance-panel {
+    padding: 16px;
+  }
+
+}
