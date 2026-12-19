@@ -6,7 +6,7 @@ const FILES_TO_CACHE = [
   "./index.html",
   "./main.css",
   "./manifest.json",
-  "./js/assistant.js"
+  "./assistant.js"
 ];
 
 self.addEventListener("install", function (event) {
