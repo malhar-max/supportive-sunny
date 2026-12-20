@@ -1,12 +1,12 @@
 
-const CACHE_NAME = "sunny-v2";
+const CACHE_NAME = "sunny-v3";
 
 const FILES = [
   "./",
   "./index.html",
   "./main.css",
   "./manifest.json",
-  "./js/assistant.js"
+  "./assistant.js"
 ];
 
 self.addEventListener("install", function (event) {
