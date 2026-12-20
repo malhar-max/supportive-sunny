@@ -1,0 +1,12 @@
+
+{
+  "name": "SUPPORTIVE SUNNY",
+  "short_name": "SUNNY",
+  "description": "Your voice. Your intelligence. Your everyday support.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06111f",
+  "theme_color": "#081426"
+}

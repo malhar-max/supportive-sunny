@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="SUPPORTIVE SUNNY - Your everyday AI assistant">
+  <title>SUPPORTIVE SUNNY</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+  <main class="container">
+
+    <header class="topbar">
+      <div>
+        <h1>☀ SUPPORTIVE SUNNY</h1>
+        <p>Your voice. Your intelligence. Your everyday support.</p>
+      </div>
+      <span class="system-status">● SYSTEM ONLINE</span>
+    </header>
+
+    <section class="hero">
+      <div class="sunny-orb">☀</div>
+      <h2>Hello, Boss!</h2>
+      <p>Your personal assistant is ready.</p>
+
+      <div class="voice-status" id="voiceStatus">
+        Voice assistant ready
+      </div>
+
+      <div class="chat-box">
+        <input id="commandInput" type="text"
+          placeholder="Ask SUNNY in English or Hinglish...">
+        <button id="sendButton">SEND</button>
+        <button id="voiceButton">🎤 MIC</button>
+      </div>
+
+      <div id="responseBox" class="response-box" aria-live="polite">
+        SUNNY: Problem? No worries. We solve them.
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Finance Agent</h2>
+      <p>Manage your business and personal finances.</p>
+
+      <div class="finance-grid">
+        <div class="stat">
+          <span>Total Income</span>
+          <strong id="totalIncome">₹0.00</strong>
+        </div>
+        <div class="stat">
+          <span>Total Expenses</span>
+          <strong id="totalExpenses">₹0.00</strong>
+        </div>
+        <div class="stat">
+          <span>Available Balance</span>
+          <strong id="availableBalance">₹0.00</strong>
+        </div>
+      </div>
+
+      <div class="form-grid">
+        <input id="financeAmount" type="number"
+          min="0.01" step="0.01" placeholder="Amount ₹">
+        <input id="financeCategory" type="text"
+          placeholder="Category">
+        <select id="financeType">
+          <option value="expense">Expense</option>
+          <option value="income">Income</option>
+        </select>
+        <button id="saveTransaction">SAVE TRANSACTION</button>
+      </div>
+
+      <div class="section-heading">
+        <h3>Transaction History</h3>
+        <button id="resetFinance" class="danger">RESET FINANCE</button>
+      </div>
+      <div id="transactionHistory">No transactions yet.</div>
+    </section>
+
+    <section class="panel">
+      <h2>Your SUNNY Agents</h2>
+      <p>Choose an agent or type a command.</p>
+
+      <div class="agent-grid">
+        <article class="agent-card">
+          <span>🔎</span>
+          <h3>Research Agent</h3>
+          <p>Search the web for information.</p>
+          <button data-command="research technology trends">OPEN AGENT</button>
+        </article>
+
+        <article class="agent-card">
+          <span>☑️</span>
+          <h3>Task Agent</h3>
+          <p>Save and manage your tasks.</p>
+          <button data-command="show tasks">OPEN AGENT</button>
+        </article>
+
+        <article class="agent-card">
+          <span>✉️</span>
+          <h3>Email Agent</h3>
+          <p>Prepare email drafts.</p>
+          <button data-command="email help">OPEN AGENT</button>
+        </article>
+
+        <article class="agent-card">
+          <span>📅</span>
+          <h3>Calendar Agent</h3>
+          <p>Save and view your events.</p>
+          <button data-command="show events">OPEN AGENT</button>
+        </article>
+
+        <article class="agent-card">
+          <span>🧠</span>
+          <h3>Memory Agent</h3>
+          <p>Save and retrieve personal notes.</p>
+          <button data-command="show memory">OPEN AGENT</button>
+        </article>
+
+        <article class="agent-card">
+          <span>🤖</span>
+          <h3>AI Brain</h3>
+          <p>Command understanding and assistant responses.</p>
+          <button data-command="help">OPEN AGENT</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Quick Command Guide</h2>
+      <div class="command-guide">
+        <p><b>Finance:</b> income 500 salary</p>
+        <p><b>Finance:</b> expense 100 food</p>
+        <p><b>Finance:</b> show balance</p>
+        <p><b>Finance:</b> monthly report</p>
+        <p><b>Tasks:</b> add task finish assignment</p>
+        <p><b>Tasks:</b> show tasks</p>
+        <p><b>Memory:</b> remember my goal is to learn AI</p>
+        <p><b>Memory:</b> show memory</p>
+        <p><b>Research:</b> research fintech trends</p>
+        <p><b>Calendar:</b> add event college meeting on 2027-01-05</p>
+        <p><b>Email:</b> email help</p>
+      </div>
+    </section>
+
+    <footer>
+      <h3>SUPPORTIVE SUNNY</h3>
+      <p>Your voice. Your intelligence. Your everyday support.</p>
+      <small>Version 1.0 | Local-first assistant</small>
+    </footer>
+
+  </main>
+
+  <script src="./js/assistant.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./service-worker.js")
+          .catch(function (error) {
+            console.error("Service worker error:", error);
+          });
+      });
+    }
+  </script>
+</body>
+</html>
